@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.geometry.Insets?>
+
+<!-- fx:controller kết nối cái giao diện này với file TodoController -->
+<VBox spacing="10" alignment="CENTER" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.kidai.todo.controllers.TodoController">
+    <padding>
+        <Insets top="20" right="20" bottom="20" left="20"/>
+    </padding>
+
+    <!-- Tiêu đề -->
+    <Label text="DANH SÁCH VIỆC CẦN LÀM" style="-fx-font-size: 20px; -fx-font-weight: bold; -fx-text-fill: blue;"/>
+
+    <!-- Khu vực nhập việc mới -->
+    <HBox spacing="10">
+        <TextField fx:id="txtNewTask" promptText="Nhập việc mới vào đây..." HBox.hgrow="ALWAYS"/>
+        <Button text="Thêm" onAction="#handleAddTask"/>
+    </HBox>
+
+    <!-- Danh sách hiển thị -->
+    <ListView fx:id="listTasks" VBox.vgrow="ALWAYS"/>
+
+    <!-- Nút xóa -->
+    <Button text="Xóa việc đã chọn" onAction="#handleDeleteTask" style="-fx-background-color: #ff4444; -fx-text-fill: white;"/>
+</VBox>
